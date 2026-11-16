@@ -1,0 +1,293 @@
+==============================================================================
+MS MARKET PULSE
+Weekly competitive intelligence for the Multiple Sclerosis market
+==============================================================================
+Issue 17  |  09 Nov - 16 Nov 2026
+27 items screened  |  8 featured
+
+------------------------------------------------------------------------------
+EDITOR'S TAKE
+------------------------------------------------------------------------------
+Zenas BioPharma initiated major global Phase 3 trials for its CNS-penetrable
+BTK inhibitor orelabrutinib in non-active secondary progressive and primary
+progressive MS, directly challenging the progressive market where options
+remain severely limited. The move highlights a broader strategic pivot toward
+progressive disease and novel mechanisms, as Novartis also advanced its oral
+BTK inhibitor remibrutinib by completing enrollment in pivotal RMS trials
+against Aubagio. Concurrently, anti-CD20 market dynamics are tightening; Roche
+finalized enrollment for its high-dose Ocrevus trial just as Sandoz advanced
+its biosimilar CYB704 into Phase 3 testing. Meanwhile, pipeline pruning took
+place elsewhere as Eli Lilly terminated its Phase 2 study of LY3541860 in RMS.
+Moving forward, industry leaders must watch for primary outcome readouts from
+Novartis's remibrutinib and Roche's high-dose Ocrevus study to see if next-
+generation targeted approaches can outpace emerging biosimilar erosion.
+
+------------------------------------------------------------------------------
+REGULATORY  (nothing featured)
+------------------------------------------------------------------------------
+No FDA actions affecting the MS market in this window. Sources checked: FDA
+press releases, drugs and MedWatch feeds.
+
+------------------------------------------------------------------------------
+CLINICAL  (8 items)
+------------------------------------------------------------------------------
+
+1. Comparative PK, PD, Efficacy, and Safety Assessment of the Proposed
+Ocrelizumab Biosimilar CYB704 and Ocrevus in Participants With Relapsing
+Multiple Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 13 Nov 2026 | Phase 3 | Active Not
+   Recruiting | Sandoz | NCT06847724
+
+   Sandoz has initiated a Phase 3 clinical trial (NCT06847724) evaluating its
+   proposed biosimilar CYB704 against reference ocrelizumab (Ocrevus-US and
+   Ocrevus-EU) in participants with relapsing multiple sclerosis. The study is
+   currently active, not recruiting, and requires participants to complete at
+   least 15 clinic visits alongside regular MRI examinations to assess
+   pharmacokinetic similarity, treatment efficacy, and safety.
+
+   WHY IT MATTERS: Sandoz's Phase 3 progress with CYB704 directly threatens
+   Roche's Ocrevus franchise by advancing a prospective low-cost biosimilar
+   alternative in the relapsing MS segment.
+   https://clinicaltrials.gov/study/NCT06847724
+
+2. A Study of Orelabrutinib in Patients With Secondary Progressive Multiple
+Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 12 Nov 2026 | Phase 3 | Recruiting |
+   Zenas BioPharma (USA), LLC | NCT07299019
+
+   Zenas BioPharma has initiated a global, randomized, double-blind Phase 3
+   trial (NCT07299019) evaluating its CNS-penetrable BTK inhibitor,
+   orelabrutinib, in patients with non-active secondary progressive multiple
+   sclerosis (spMS). The study is currently recruiting approximately 990
+   participants randomized 2:1 against placebo, with treatment duration
+   ranging from 24 to 60 months and a 12-month minimum exposure requirement.
+
+   WHY IT MATTERS: This trial directly advances orelabrutinib into late-stage
+   development for non-active spMS, entering a high-unmet-need segment and
+   positioning Zenas BioPharma to compete against rival BTK inhibitors
+   currently targeting progressive MS populations.
+   https://clinicaltrials.gov/study/NCT07299019
+
+3. A Study to Investigate Long-term Safety and Tolerability of Frexalimab in
+Participants With Multiple Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 12 Nov 2026 | Phase 3 | Not Yet
+   Recruiting | Sanofi | NCT07930624
+
+   Sanofi has registered a global Phase 3 open-label extension trial (LTS18002
+   / NCT07930624) to evaluate the long-term safety, tolerability, and efficacy
+   of its anti-CD40L monoclonal antibody frexalimab in participants with
+   multiple sclerosis. The study will enroll participants from parent studies
+   (ACT16877, EFC17504, EFC18098, ASY22814, and EFC17919A/B), providing up to
+   96 weeks of open-label treatment followed by a 24-week safety follow-up.
+   Protocol provisions include at-home subcutaneous administration options,
+   utilizing an on-body delivery system (OBDS VT) device for participants
+   transitioning from study EFC18098.
+
+   WHY IT MATTERS: This long-term extension study advances Sanofi's Phase 3
+   development strategy for frexalimab, building extended safety and
+   durability data while testing home-based subcutaneous delivery devices to
+   compete against established B-cell depleters and emerging oral BTK
+   inhibitors in the MS landscape.
+   https://clinicaltrials.gov/study/NCT07930624
+
+4. Efficacy and Safety of Remibrutinib Compared to Teriflunomide in
+Participants With Relapsing Multiple Sclerosis (RMS)
+   Impact 4/5 | ClinicalTrials.gov | 12 Nov 2026 | Phase 3 | Active Not
+   Recruiting | Novartis Pharmaceuticals | NCT05156281
+
+   Novartis's Phase 3 study evaluating oral BTK inhibitor remibrutinib against
+   Aubagio (teriflunomide) in relapsing multiple sclerosis (NCT05156281) has
+   reached active, not recruiting status. The pivotal trial evaluates the
+   comparative efficacy and safety of remibrutinib in participants with
+   relapsing forms of the disease. This status update indicates that patient
+   enrolment is complete as the trial progresses toward primary outcome
+   readouts.
+
+   WHY IT MATTERS: Completion of enrolment advances Novartis's oral BTK
+   inhibitor closer to pivotal Phase 3 data, directly challenging established
+   oral disease-modifying therapies and rival BTK inhibitor pipelines from
+   Sanofi and Merck KGaA.
+   https://clinicaltrials.gov/study/NCT05156281
+
+5. A Study of Orelabrutinib in Patients With Primary Progressive Multiple
+Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 10 Nov 2026 | Phase 3 | Recruiting |
+   Zenas BioPharma (USA), LLC | NCT07067463
+
+   Zenas BioPharma has initiated recruitment for a global Phase 3 clinical
+   trial (NCT07067463) evaluating its CNS-penetrable BTK inhibitor,
+   orelabrutinib, in primary progressive multiple sclerosis (PPMS). The
+   randomized, double-blind, parallel-group study will enroll approximately
+   705 patients in a 2:1 ratio against placebo, with treatment duration
+   ranging between 30 and 60 months and a minimum exposure of 12 months.
+
+   WHY IT MATTERS: Zenas BioPharma's Phase 3 trial advances another CNS-
+   penetrant BTK inhibitor into primary progressive MS, directly expanding
+   competitive pressure on established progressive MS therapies like Roche's
+   Ocrevus and other late-stage BTKi programs in non-relapsing populations.
+   https://clinicaltrials.gov/study/NCT07067463
+
+6. A Study to Evaluate the Efficacy, Safety and Pharmacokinetics (PK) of a
+Higher Dose of Ocrelizumab in Adults With Relapsing Multiple Sclerosis (RMS)
+   Impact 4/5 | ClinicalTrials.gov | 10 Nov 2026 | Phase 3 | Active Not
+   Recruiting | Hoffmann-La Roche | NCT04544436
+
+   Hoffmann-La Roche's Phase 3 trial evaluating a higher dose of ocrelizumab
+   intravenous infusion every 24 weeks compared to the approved 600 mg dose in
+   adults with Relapsing Multiple Sclerosis is now Active, Not Recruiting. The
+   randomized, double-blind, parallel-group, multicenter study (NCT04544436)
+   assesses the efficacy, safety, and pharmacokinetics of the higher-dose
+   regimen in this patient population.
+
+   WHY IT MATTERS: Completion of recruitment in this Phase 3 trial advances
+   Roche's efforts to optimize ocrelizumab dosing, which could alter the
+   competitive profile of its anti-CD20 franchise against rival therapies in
+   the relapsing MS market.
+   https://clinicaltrials.gov/study/NCT04544436
+
+7. A Study of Nasal Foralumab in Non-Active Secondary Progressive Multiple
+Sclerosis Patients
+   Impact 3/5 | ClinicalTrials.gov | 12 Nov 2026 | Phase 2 | Completed |
+   Tiziana Life Sciences LTD | NCT06292923
+
+   Tiziana Life Sciences completed a Phase 2a randomized, double-blind,
+   placebo-controlled multicenter dose-ranging study evaluating nasal
+   foralumab in patients with non-active secondary progressive multiple
+   sclerosis (SPMS). The trial tested 50 μg/dose and 100 μg/dose against
+   placebo over 12 weeks to assess primary safety and tolerability endpoints,
+   as well as changes in microglial activation via [18F]PBR06-PET scans.
+
+   WHY IT MATTERS: Completion of this Phase 2a trial provides early clinical
+   proof-of-concept data for Tiziana's nasal anti-CD3 approach targeting
+   neuroinflammation and microglial activation in non-active SPMS, an
+   underserved population with limited approved therapeutic options.
+   https://clinicaltrials.gov/study/NCT06292923
+
+8. A Study of LY3541860 in Adult Participants With Relapsing Multiple
+Sclerosis
+   Impact 3/5 | ClinicalTrials.gov | 12 Nov 2026 | Phase 2 | Terminated | Eli
+   Lilly and Company | NCT06220669
+
+   Eli Lilly and Company has terminated its Phase 2 clinical trial
+   (NCT06220669) evaluating LY3541860 in adult participants with relapsing
+   multiple sclerosis. The study was designed to assess the safety and
+   efficacy of the asset over a 9-month treatment period followed by a 6-month
+   safety follow-up.
+
+   WHY IT MATTERS: The termination of LY3541860's Phase 2 program removes a
+   potential novel pipeline competitor from Eli Lilly in the crowded relapsing
+   multiple sclerosis landscape, relieving mid-term pipeline pressure on
+   established RMS disease-modifying therapy developers.
+   https://clinicaltrials.gov/study/NCT06220669
+
+------------------------------------------------------------------------------
+COMMERCIAL/CORPORATE  (nothing featured)
+------------------------------------------------------------------------------
+No qualifying deal, earnings or pricing coverage in this window. Source
+checked: curated industry news.
+
+------------------------------------------------------------------------------
+ALSO TRACKED THIS WEEK  (19 items)
+------------------------------------------------------------------------------
+Screened and scored below the impact threshold. Listed for completeness.
+
+- A Study of IMS001 in Patients With Multiple Sclerosis
+  ClinicalTrials.gov | Zhuhai Hengqin ImStem Biotechnology Co., Ltd.
+  https://clinicaltrials.gov/study/NCT07935031
+
+- Effects of Ozanimod on Immune-mediated Mechanisms of Neurodegeneration in
+Multiple Sclerosis - a Preclinical Study
+  ClinicalTrials.gov | Neuromed IRCCS
+  https://clinicaltrials.gov/study/NCT05245344
+
+- A Multicenter Phase 1 Study of Orca-Q in Primary Progressive Multiple
+Sclerosis
+  ClinicalTrials.gov | Orca Biosystems, Inc.
+  https://clinicaltrials.gov/study/NCT06900192
+
+- ELIOS - Investigational Biomarkers to Track Disease Modification in Active
+RRMS
+  ClinicalTrials.gov | Novartis Pharmaceuticals
+  https://clinicaltrials.gov/study/NCT06733922
+
+- Skeletal Muscle Aging and Responsiveness in Aged People With MS
+  ClinicalTrials.gov | Oklahoma Medical Research Foundation
+  https://clinicaltrials.gov/study/NCT07500727
+
+- Relating Genetic and Environmental Risk Scores to Multiple Sclerosis
+Susceptibility
+  ClinicalTrials.gov | National Institute of Neurological Disorders and Stroke
+  (NINDS)
+  https://clinicaltrials.gov/study/NCT01617395
+
+- A Study Utilising Data From European Union (EU) National Multiple Sclerosis
+(MS) Registries to Assess the Incidence of Anti-Natalizumab Antibody Among
+Participants Who Receive Subcutaneous Administration of Natalizumab for
+Treatment of Relapsing-remitting Multiple Sclerosis (RRMS)
+  ClinicalTrials.gov | Biogen
+  https://clinicaltrials.gov/study/NCT05925049
+
+- An Open-label Phase I/II Safety and Feasibility Basket Study of UKT-CART19.1
+  ClinicalTrials.gov | University Hospital Tuebingen
+  https://clinicaltrials.gov/study/NCT07932262
+
+- ADONeSS - Study of Autoimmune Diseases of the Nervous System
+  ClinicalTrials.gov | Walton Centre NHS Foundation Trust
+  https://clinicaltrials.gov/study/NCT07930663
+
+- Targeting Agonists of Glucagon-like Peptide-1 Receptor for Multiple
+Sclerosis
+  ClinicalTrials.gov | Johns Hopkins University
+  https://clinicaltrials.gov/study/NCT07497399
+
+- Fighting Fatigue in Multiple Sclerosis: TMS vs. tDCS Efficacy.
+  ClinicalTrials.gov | Universitat Oberta de Catalunya
+  https://clinicaltrials.gov/study/NCT07842302
+
+- Influence of Therapeutic Failure on the Psychosocial Experience in Multiple
+Sclerosis
+  ClinicalTrials.gov | University Hospital, Caen
+  https://clinicaltrials.gov/study/NCT07372599
+
+- Psychodrama for Adults With Relapsing-Remitting Multiple Sclerosis: A Mixed-
+Methods Study
+  ClinicalTrials.gov | Bahçeşehir University
+  https://clinicaltrials.gov/study/NCT07928765
+
+- Evaluation of an Online, On Demand Multimodal Wellness Program to Reduce
+Fatigue and Improve Quality of Life in Progressive Multiple Sclerosis.
+  ClinicalTrials.gov | University of Iowa
+  https://clinicaltrials.gov/study/NCT07831928
+
+- Testing an Immunotherapy Anti-cancer Drug, Nivolumab, for Advanced Cancers
+in Patients With Autoimmune Disorders, AIM-NIVO
+  ClinicalTrials.gov | National Cancer Institute (NCI)
+  https://clinicaltrials.gov/study/NCT03816345
+
+- Comprehensive Multimodal Analysis of Neuroimmunological Diseases of the
+Central Nervous System
+  ClinicalTrials.gov | National Institute of Allergy and Infectious Diseases
+  (NIAID)
+  https://clinicaltrials.gov/study/NCT00794352
+
+- The Effects of Tai Chi in Individuals With Multiple Sclerosis
+  ClinicalTrials.gov | Pamukkale University
+  https://clinicaltrials.gov/study/NCT07928557
+
+- Investigating the Impact of Treadmill-integrated Virtual Reality Training on
+Walking Outside the Clinic
+  ClinicalTrials.gov | Shepherd Center, Atlanta GA
+  https://clinicaltrials.gov/study/NCT07927439
+
+- Kesimpta (Ofatumumab) Pregnancy Registry
+  ClinicalTrials.gov | Novartis Pharmaceuticals
+  https://clinicaltrials.gov/study/NCT05634967
+
+==============================================================================
+Generated automatically from ClinicalTrials.gov API v2, three U.S. FDA RSS
+feeds (press releases, drugs, MedWatch), and curated news. Summaries,
+categories and impact scores generated by Google Gemini (gemini-3.6-flash).
+Compiled 2026-11-16 10:01 UTC.
+This briefing summarises public information for competitive intelligence
+purposes and is not medical, investment or regulatory advice.
+==============================================================================
