@@ -1,6 +1,20 @@
 {
   "issues": [
     {
+      "number": 18,
+      "date": "2026-11-23",
+      "path": "newsletters/2026-11-23/index.html",
+      "text_path": "newsletters/2026-11-23/newsletter.txt",
+      "item_count": 18,
+      "screened_count": 24,
+      "categories": {
+        "Clinical": 18
+      },
+      "top_headline": "A Study to Evaluate the Efficacy and Safety of Ocrelizumab in Adults With Primary Progressive Multiple Sclerosis",
+      "ai_enabled": true,
+      "generated_at": "2026-11-23T11:01:33Z"
+    },
+    {
       "number": 17,
       "date": "2026-11-16",
       "path": "newsletters/2026-11-16/index.html",
