@@ -1,0 +1,263 @@
+==============================================================================
+MS MARKET PULSE
+Weekly competitive intelligence for the Multiple Sclerosis market
+==============================================================================
+Issue 19  |  23 Nov - 30 Nov 2026
+28 items screened  |  5 featured
+
+------------------------------------------------------------------------------
+EDITOR'S TAKE
+------------------------------------------------------------------------------
+Zenas BioPharma has significantly escalated the competitive pressure in
+progressive disease by initiating twin global Phase 3 trials for its CNS-
+penetrable BTK inhibitor, orelabrutinib, in non-active secondary progressive
+and primary progressive multiple sclerosis. This aggressive move highlights a
+growing strategic imperative to address non-relapsing populations where
+neurodegeneration remains unserved by current therapies. Meanwhile, TG
+Therapeutics is executing a defensive lifecycle management strategy for its
+anti-CD20 monoclonal antibody ublituximab, concurrently recruiting for Phase
+3b optimized dosing, pediatric relapsing MS, and Phase 2 subcutaneous
+autoinjector trials. The contrast illustrates a clear market bifurcation:
+Zenas is betting on novel disease-modifying mechanisms for high-unmet-need
+progressive niches, while TG Therapeutics works to maximize convenience and
+demographic reach for its established B-cell depletor. Moving forward,
+strategy teams should track enrollment speed across Zenas's placebo-controlled
+trials and watch for preliminary Phase 2 bioavailability data on subcutaneous
+ublituximab to gauge its viability against rival SC anti-CD20s.
+
+------------------------------------------------------------------------------
+REGULATORY  (nothing featured)
+------------------------------------------------------------------------------
+No FDA actions affecting the MS market in this window. Sources checked: FDA
+press releases, drugs and MedWatch feeds.
+
+------------------------------------------------------------------------------
+CLINICAL  (5 items)
+------------------------------------------------------------------------------
+
+1. A Study of Orelabrutinib in Patients With Secondary Progressive Multiple
+Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 25 Nov 2026 | Phase 3 | Recruiting |
+   Zenas BioPharma (USA), LLC | NCT07299019
+
+   Zenas BioPharma has initiated recruitment for a global Phase 3 randomized,
+   double-blind study evaluating orelabrutinib in non-active secondary
+   progressive multiple sclerosis (non-active SPMS). The trial (NCT07299019)
+   will enroll approximately 990 patients randomized 2:1 against placebo, with
+   treatment duration ranging from 24 to 60 months and a 12-month minimum
+   requirement. Orelabrutinib is a central nervous system-penetrable Bruton's
+   tyrosine kinase (BTK) inhibitor.
+
+   WHY IT MATTERS: Zenas BioPharma's advancement of a CNS-penetrable BTK
+   inhibitor into pivotal Phase 3 trials for non-active SPMS directly targets
+   an underserved progressive MS population, escalating competition for
+   developers of neurodegenerative-focused MS pipeline assets.
+   https://clinicaltrials.gov/study/NCT07299019
+
+2. Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified
+Regimen of Ublituximab
+   Impact 4/5 | ClinicalTrials.gov | 24 Nov 2026 | Phase 3 | Recruiting | TG
+   Therapeutics, Inc. | NCT05877963
+
+   TG Therapeutics is recruiting for a Phase 3b trial (NCT05877963) evaluating
+   a modified regimen of ublituximab in participants with relapsing multiple
+   sclerosis. The study consists of three parts assessing efficacy via T1 Gd-
+   enhancing lesions in open-label Part A, pharmacokinetics in double-blind
+   Part B, and efficacy in patients with a suboptimal response to prior anti-
+   CD20 therapy in open-label Part C.
+
+   WHY IT MATTERS: Successful execution of this trial could allow TG
+   Therapeutics to optimize dosing regimens and capture market share from
+   established anti-CD20 competitors by targeting patients with suboptimal
+   responses to prior anti-CD20 therapies.
+   https://clinicaltrials.gov/study/NCT05877963
+
+3. A Study of Orelabrutinib in Patients With Primary Progressive Multiple
+Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 24 Nov 2026 | Phase 3 | Recruiting |
+   Zenas BioPharma (USA), LLC | NCT07067463
+
+   Zenas BioPharma has initiated recruitment for a global Phase 3 trial
+   (NCT07067463) evaluating orelabrutinib, a CNS-penetrable BTK inhibitor, in
+   patients with primary progressive multiple sclerosis (PPMS). The
+   randomized, double-blind, parallel-group study will enroll approximately
+   705 subjects in a 2:1 ratio against placebo, with treatment duration
+   ranging from 12 to 60 months.
+
+   WHY IT MATTERS: This Phase 3 trial advances orelabrutinib into late-stage
+   development for PPMS, directly threatening Roche's ocrelizumab monopoly in
+   the progressive MS segment and adding to the competitive pipeline of oral
+   BTK inhibitors.
+   https://clinicaltrials.gov/study/NCT07067463
+
+4. Study to Assess Effects of Ublituximab in Pediatric Participants With
+Relapsing Forms of Multiple Sclerosis
+   Impact 3/5 | ClinicalTrials.gov | 24 Nov 2026 | Phase 2, Phase 3 |
+   Recruiting | TG Therapeutics, Inc. | NCT07220252
+
+   TG Therapeutics has initiated recruitment for a Phase 2/3 trial
+   (NCT07220252) evaluating ublituximab in pediatric participants aged 10 to
+   less than 18 years with relapsing forms of multiple sclerosis. Part A of
+   the study assesses the asset's pharmacokinetics and pharmacodynamics, while
+   Part B evaluates non-inferiority against fingolimod, followed by a long-
+   term extension period in Part C.
+
+   WHY IT MATTERS: This trial extends ublituximab's clinical evaluation into
+   pediatric RMS, directly challenging established pediatric options like
+   Novartis's fingolimod.
+   https://clinicaltrials.gov/study/NCT07220252
+
+5. A Study to Evaluate Pharmacokinetics (PK) and Safety of Subcutaneous (SC)
+Ublituximab Administered at Various Injection Sites and Relative
+Bioavailability Via Autoinjector (AI) Versus Syringe Subcutaneously in
+Participants With Multiple Sclerosis (MS)
+   Impact 3/5 | ClinicalTrials.gov | 24 Nov 2026 | Phase 2 | Active Not
+   Recruiting | TG Therapeutics, Inc. | NCT07503873
+
+   TG Therapeutics is conducting a Phase 2 study (NCT07503873) evaluating the
+   pharmacokinetics, safety, and relative bioavailability of subcutaneous (SC)
+   ublituximab in participants with multiple sclerosis. The trial assesses SC
+   administration across various injection sites as well as prefilled pen
+   autoinjector delivery compared to a prefilled syringe. The study status is
+   currently listed as Active, Not Recruiting.
+
+   WHY IT MATTERS: Developing a subcutaneous autoinjector formulation for
+   ublituximab could improve patient convenience and compete directly against
+   existing self-administered subcutaneous CD20 and disease-modifying
+   therapies in the MS market.
+   https://clinicaltrials.gov/study/NCT07503873
+
+------------------------------------------------------------------------------
+COMMERCIAL/CORPORATE  (nothing featured)
+------------------------------------------------------------------------------
+2 items screened in this category, none clearing the impact threshold. Listed
+under Also tracked below.
+
+------------------------------------------------------------------------------
+ALSO TRACKED THIS WEEK  (23 items)
+------------------------------------------------------------------------------
+Screened and scored below the impact threshold. Listed for completeness.
+
+- Tiziana Life Sciences reports no drug-related serious adverse events in
+foralumab filing
+  Mugglehead Investment Magazine
+  https://mugglehead.com/tiziana-life-sciences-foralumab-annual-safety-report/
+
+- Safety and Efficacy of Umbilical Cord Mesenchymal Stem Cell Therapy for
+Patients With Progressive Multiple Sclerosis and Neuromyelitis Optica
+  ClinicalTrials.gov | Shenzhen Beike Bio-Technology Co., Ltd.
+  https://clinicaltrials.gov/study/NCT01364246
+
+- Concentration of Ofatumumab in the Breast Milk of Lactating Women With
+Relapsing Forms of Multiple Sclerosis
+  ClinicalTrials.gov | Novartis Pharmaceuticals
+  https://clinicaltrials.gov/study/NCT06444113
+
+- Ublituximab (Briumvi) for Early Forms of Relapsing Multiple Sclerosis
+  ClinicalTrials.gov | Northwestern University
+  https://clinicaltrials.gov/study/NCT07225361
+
+- An Extension Study of Ublituximab in Participants With Relapsing Multiple
+Sclerosis
+  ClinicalTrials.gov | TG Therapeutics, Inc.
+  https://clinicaltrials.gov/study/NCT04130997
+
+- Assessing Changes in Multi-parametric MRI in Patients With Acute
+Demyelinating Lesions Taking Clemastine Fumarate as a Myelin Repair Therapy
+  ClinicalTrials.gov | University of California, San Francisco
+  https://clinicaltrials.gov/study/NCT06065670
+
+- Central Nervous System Uptake of Anti-CD8+ T Cell Minibodies in Multiple
+Sclerosis and Progressive Multifocal Leukoencephalopathy
+  ClinicalTrials.gov | National Institute of Neurological Disorders and Stroke
+  (NINDS)
+  https://clinicaltrials.gov/study/NCT05849467
+
+- FES: Effect on Walking in the Real World and Participation in Daily Life in
+People With Multiple Sclerosis.
+  ClinicalTrials.gov | University of California, San Francisco
+  https://clinicaltrials.gov/study/NCT07706114
+
+- Acute Intermittent Hypoxia Combined With Gait Training in Multiple Sclerosis
+  ClinicalTrials.gov | Shirley Ryan AbilityLab
+  https://clinicaltrials.gov/study/NCT07631923
+
+- In Vivo Characterization of Inflammation With Ferumoxytol, an Ultrasmall
+Superparamagnetic Iron Oxide Nanoparticle, on 7 Tesla Magnetic Resonance
+Imaging
+  ClinicalTrials.gov | National Institute of Neurological Disorders and Stroke
+  (NINDS)
+  https://clinicaltrials.gov/study/NCT02511028
+
+- Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis:
+ExeRVIEM III
+  ClinicalTrials.gov | University of Vigo
+  https://clinicaltrials.gov/study/NCT07738120
+
+- Neurorehabilitation of Cognitive Deficits in Multiple Sclerosis Using an
+Adaptive Cognitive Exergame
+  ClinicalTrials.gov | Prof. Arseny Sokolov, MD, PhD
+  https://clinicaltrials.gov/study/NCT07086950
+
+- McArdle Sign Study
+  ClinicalTrials.gov | University of Virginia
+  https://clinicaltrials.gov/study/NCT07956247
+
+- A Study Evaluating the Effect of BRIUMVI® (Ublituximab) on Pregnancy and
+Infant Outcomes in Participants With Multiple Sclerosis (MS)
+  ClinicalTrials.gov | TG Therapeutics, Inc.
+  https://clinicaltrials.gov/study/NCT06433765
+
+- Relating Genetic and Environmental Risk Scores to Multiple Sclerosis
+Susceptibility
+  ClinicalTrials.gov | National Institute of Neurological Disorders and Stroke
+  (NINDS)
+  https://clinicaltrials.gov/study/NCT01617395
+
+- Physical Activity Intervention for Individuals Newly Diagnosed With MS
+  ClinicalTrials.gov | University of Illinois Chicago
+  https://clinicaltrials.gov/study/NCT07731659
+
+- NARCOMS Registry: A Multiple Sclerosis Registry
+  ClinicalTrials.gov | University of Texas Southwestern Medical Center
+  https://clinicaltrials.gov/study/NCT01018537
+
+- Multiple sclerosis treatment market to reach $33b by 2034
+  Healthcare Asia Magazine
+  https://healthcareasiamagazine.com/healthcare/news/multiple-sclerosis-treatment-market-reach-33b-2034
+
+- Effect of Home Exercise Program on Various Parameters in Patients With
+Multiple Sclerosis
+  ClinicalTrials.gov | Muğla Sıtkı Koçman University
+  https://clinicaltrials.gov/study/NCT05447143
+
+- IMPROVE: Integration of Patient-Generated Health Data for Value-Based
+Healthcare
+  ClinicalTrials.gov | Fondazione Italiana Sclerosi Multipla
+  https://clinicaltrials.gov/study/NCT07958730
+
+- Comprehensive Multimodal Analysis of Neuroimmunological Diseases of the
+Central Nervous System
+  ClinicalTrials.gov | National Institute of Allergy and Infectious Diseases
+  (NIAID)
+  https://clinicaltrials.gov/study/NCT00794352
+
+- Evaluating the Effect of the Zeen Mobility Device on Clinical Practicality,
+Safety, and Impact (Via Assessments of Walking, Standing Tolerance, Balance,
+Endurance, Effort, and Participation in Daily Tasks) in an Outpatient
+Rehabilitation Setting for Individuals With Mobility Impairments.
+  ClinicalTrials.gov | Casa Colina Hospital and Centers for Healthcare
+  https://clinicaltrials.gov/study/NCT07923201
+
+- Multiple Sclerosis Treatment Choices: Expert Tips for the Generalist
+  Medscape
+  https://www.medscape.com/viewarticle/multiple-sclerosis-treatment-choices-expert-tips-generalist-2026a10014z5
+
+==============================================================================
+Generated automatically from ClinicalTrials.gov API v2, three U.S. FDA RSS
+feeds (press releases, drugs, MedWatch), and curated news. Summaries,
+categories and impact scores generated by Google Gemini (gemini-3.6-flash).
+Compiled 2026-11-30 12:03 UTC.
+This briefing summarises public information for competitive intelligence
+purposes and is not medical, investment or regulatory advice.
+==============================================================================
