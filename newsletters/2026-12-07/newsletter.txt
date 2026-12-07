@@ -1,0 +1,248 @@
+==============================================================================
+MS MARKET PULSE
+Weekly competitive intelligence for the Multiple Sclerosis market
+==============================================================================
+Issue 20  |  30 Nov - 07 Dec 2026
+29 items screened  |  5 featured
+
+------------------------------------------------------------------------------
+EDITOR'S TAKE
+------------------------------------------------------------------------------
+Hoffmann-La Roche's Phase 3 fenebrutinib trial against teriflunomide reaching
+active, non-recruiting status marks a critical milestone in the high-stakes
+BTK inhibitor race for relapsing MS. Concurrently, TG Therapeutics is
+aggressively defending and expanding its anti-CD20 footprint by advancing a
+subcutaneous formulation of ublituximab into Phase 3 testing to challenge
+established self-injected DMTs. Together, these developments highlight a
+broader competitive push toward next-generation delivery mechanisms and high-
+efficacy oral agents aimed at reshaping the relapsing MS standard of care.
+Janssen also signaled progress in novel remyelination or neuroprotective
+pathways by completing its Phase 2 study of PIPE-307, while Celgene initiated
+Phase 2 recruitment for BMS-986368 in MS spasticity. Stakeholders should now
+watch for Roche's preliminary double-blind fenebrutinib readouts to determine
+whether an open-label extension is warranted, alongside TG Therapeutics'
+initial pharmacokinetic data for subcutaneous ublituximab.
+
+------------------------------------------------------------------------------
+REGULATORY  (nothing featured)
+------------------------------------------------------------------------------
+No FDA actions affecting the MS market in this window. Sources checked: FDA
+press releases, drugs and MedWatch feeds.
+
+------------------------------------------------------------------------------
+CLINICAL  (4 items)
+------------------------------------------------------------------------------
+
+1. A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With
+Teriflunomide in Relapsing Multiple Sclerosis (RMS)
+   Impact 4/5 | ClinicalTrials.gov | 02 Dec 2026 | Phase 3 | Active Not
+   Recruiting | Hoffmann-La Roche | NCT04586010
+
+   Hoffmann-La Roche's Phase 3 study (NCT04586010) evaluating fenebrutinib
+   against teriflunomide in adult participants with relapsing multiple
+   sclerosis (RMS) has reached Active, Not Recruiting status. The double-blind
+   trial compares the efficacy and safety of the two agents on disability
+   progression and relapse rate. Following double-blind result disclosure,
+   Roche will evaluate whether to launch an open-label extension phase.
+
+   WHY IT MATTERS: Completion of double-blind dosing advances Roche's oral BTK
+   inhibitor fenebrutinib toward a pivotal Phase 3 readout against Sanofi's
+   Aubagio (teriflunomide), directly positioning Roche to challenge both
+   established oral disease-modifying therapies and rival BTK inhibitors in
+   RMS.
+   https://clinicaltrials.gov/study/NCT04586010
+
+2. A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety,
+Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants
+With Relapsing Multiple Sclerosis (RMS)
+   Impact 4/5 | ClinicalTrials.gov | 02 Dec 2026 | Phase 3 | Active Not
+   Recruiting | TG Therapeutics, Inc. | NCT07211633
+
+   TG Therapeutics is evaluating the pharmacokinetics of subcutaneous
+   ublituximab compared to its intravenous formulation in a Phase 3 study in
+   participants with relapsing multiple sclerosis (RMS). The trial
+   (NCT07211633) is currently active, not recruiting, and is also assessing
+   the asset's pharmacodynamics, safety, radiological, and clinical effects.
+
+   WHY IT MATTERS: A successful subcutaneous formulation of ublituximab would
+   directly challenge established anti-CD20 therapies like Roche's Ocrevus and
+   Novartis's Kesimpta by offering TG Therapeutics an at-home or quicker
+   administration route in the RMS market.
+   https://clinicaltrials.gov/study/NCT07211633
+
+3. Study to Evaluate the Safety and Efficacy of PIPE-307 in Subjects With
+Relapsing-Remitting Multiple Sclerosis
+   Impact 3/5 | ClinicalTrials.gov | 02 Dec 2026 | Phase 2 | Completed |
+   Janssen Research & Development, LLC | NCT06083753
+
+   Janssen Research & Development completed a 30-week Phase 2 randomized,
+   double-blind study evaluating the safety and efficacy of PIPE-307 in
+   subjects with relapsing-remitting multiple sclerosis (NCT06083753). The
+   trial evaluated 1:1:1 randomization across two distinct PIPE-307 dose
+   cohorts against placebo.
+
+   WHY IT MATTERS: Completion of this Phase 2 study advances PIPE-307's
+   clinical profile, potentially positioning Janssen to challenge established
+   relapsing-remitting MS disease-modifying therapies if positive data
+   emerges.
+   https://clinicaltrials.gov/study/NCT06083753
+
+4. A Study to Evaluate the Efficacy, Safety and Tolerability of BMS-986368 in
+Participants With Multiple Sclerosis Spasticity
+   Impact 3/5 | ClinicalTrials.gov | 02 Dec 2026 | Phase 2 | Recruiting |
+   Celgene | NCT06782490
+
+   Celgene is actively recruiting participants for a Phase 2 clinical trial
+   (NCT06782490) evaluating BMS-986368. The study aims to evaluate the
+   efficacy, safety, and tolerability of the asset specifically in
+   participants with Multiple Sclerosis spasticity. Completion is currently
+   targeted for December 2026.
+
+   WHY IT MATTERS: Celgene's progression of BMS-986368 into Phase 2
+   development targets MS spasticity, a symptomatic area distinct from
+   disease-modifying therapies that could impact symptomatic management
+   strategies for MS patients.
+   https://clinicaltrials.gov/study/NCT06782490
+
+------------------------------------------------------------------------------
+COMMERCIAL/CORPORATE  (1 item)
+------------------------------------------------------------------------------
+
+1. TG Therapeutics Sees BRIUMVI Growth, Targets Self-Injected MS Treatment
+Market
+   Impact 3/5 | TradingView | 05 Dec 2026
+
+   TG Therapeutics reported sales growth for BRIUMVI (ublituximab-xiiy) and
+   announced strategic plans to enter the self-injected multiple sclerosis
+   treatment segment. The initiative targets market share currently held by
+   subcutaneous and intramuscular disease-modifying therapies.
+
+   WHY IT MATTERS: TG Therapeutics' planned expansion into self-injected
+   formulations directly challenges incumbent subcutaneous anti-CD20 and
+   platform therapies from Novartis, Roche, and Biogen.
+   https://www.tradingview.com/news/marketbeat:82157f29e094b:0-tg-therapeutics-sees-briumvi-growth-targets-self-injected-ms-treatment-market/
+
+------------------------------------------------------------------------------
+ALSO TRACKED THIS WEEK  (24 items)
+------------------------------------------------------------------------------
+Screened and scored below the impact threshold. Listed for completeness.
+
+- Scientists uncover new clues to repairing nerve damage in multiple sclerosis
+  Science Daily
+  https://www.sciencedaily.com/releases/2026/11/261129014732.htm
+
+- Off-label drug equally effective in MS with 6-month or 1-year dosing
+  Multiple Sclerosis News Today
+  https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5
+
+- Study to Investigate the Immune Response and Safety of Prophylactic Vaccines
+in Patients Treated for Multiple Sclerosis
+  ClinicalTrials.gov | Dr. med. Micha Loebermann
+  https://clinicaltrials.gov/study/NCT02275741
+
+- Multiple sclerosis disability can progress despite modern anti-inflammatory
+treatments - News-Medical
+  News-Medical
+  https://www.news-medical.net/news/20261203/Multiple-sclerosis-disability-can-progress-despite-modern-anti-inflammatory-treatments.aspx
+
+- Longitudinal Assessment of Iron Rims in MS Lesions
+  ClinicalTrials.gov | Nottingham University Hospitals NHS Trust
+  https://clinicaltrials.gov/study/NCT05123443
+
+- A Study to Evaluate Ocrelizumab Treatment in Participants With Progressive
+Multiple Sclerosis (PMS); Spinal Cord Magnetic Resonance Imaging (MRI)
+Country-specific Sub Study in Participants With PMS Treated in MN39159; Italy-
+specific Sub Study Measuring Disability in PMS Using an Engineered Glove
+  ClinicalTrials.gov | Hoffmann-La Roche
+  https://clinicaltrials.gov/study/NCT03523858
+
+- Alternate Pre-med in Anti-Cluster of Differentiation 20 (CD20) Pilot Project
+  ClinicalTrials.gov | University of Miami
+  https://clinicaltrials.gov/study/NCT07472413
+
+- Grey Matter Damage at the Earliest Phase of Multiple Sclerosis : a
+Longitudinal 7T MRI Study
+  ClinicalTrials.gov | Assistance Publique Hopitaux De Marseille
+  https://clinicaltrials.gov/study/NCT03659981
+
+- Transcranial Electrical Stimulation in Multiple Sclerosis
+  ClinicalTrials.gov | Universitair Ziekenhuis Brussel
+  https://clinicaltrials.gov/study/NCT06966128
+
+- Smoldering Inflammation in MS
+  ClinicalTrials.gov | Washington University School of Medicine
+  https://clinicaltrials.gov/study/NCT06591429
+
+- Multinuclear MRI in Central Nervous System Autoimmune Diseases
+  ClinicalTrials.gov | Tongji Hospital
+  https://clinicaltrials.gov/study/NCT07966426
+
+- Home-based Spinal Cord Stimulation for Hand & Arm Function in MS
+  ClinicalTrials.gov | University of Washington
+  https://clinicaltrials.gov/study/NCT07673354
+
+- Comparison of Efficacy and Safety in Patients Switching From MabThera® to
+Rixathon® in Relapsing-Remitting Multiple Sclerosis
+  ClinicalTrials.gov | Uppsala University
+  https://clinicaltrials.gov/study/NCT07235644
+
+- MS sufferers needed for trial into new treatments
+  BBC
+  https://www.bbc.com/news/articles/ck1l0qeevgjjo
+
+- Factorial Optimization Trial to Test Cognitive Behavioral Therapy Components
+for Multiple Sclerosis Fatigue
+  ClinicalTrials.gov | University of Washington
+  https://clinicaltrials.gov/study/NCT06809192
+
+- Fall Prevention Among People With Spinal Cord Injury and Multiple Sclerosis
+Who Use Wheelchairs and Scooters
+  ClinicalTrials.gov | University of Illinois at Urbana-Champaign
+  https://clinicaltrials.gov/study/NCT07167680
+
+- MS-NEUROPLAST: Neuroplasticity of Cortical Areas Induced by Cognitive
+Training in Patients With Multiple Sclerosis
+  ClinicalTrials.gov | Aristotle University Of Thessaloniki
+  https://clinicaltrials.gov/study/NCT04806568
+
+- Efficacy of Diet on Quality of Life in Multiple Sclerosis
+  ClinicalTrials.gov | Terry L. Wahls
+  https://clinicaltrials.gov/study/NCT05007483
+
+- Tissue Repository Providing Annotated Biospecimens for Approved
+Investigator-directed Biomedical Research Initiatives
+  ClinicalTrials.gov | Sanguine Biosciences
+  https://clinicaltrials.gov/study/NCT05635266
+
+- The Effect of m-LSVT BIG and Pilates Training on Cognitive Status, Physical
+Performance, and Proprioception in Individuals With Multiple Sclerosis
+  ClinicalTrials.gov | Cumhuriyet University
+  https://clinicaltrials.gov/study/NCT07968558
+
+- A Study of Disease Modifying Therapy Use in Women With Multiple Sclerosis
+Before, During, and After Pregnancy
+  ClinicalTrials.gov | Novartis Pharmaceuticals
+  https://clinicaltrials.gov/study/NCT07844070
+
+- The next challenge in MS research is proving remyelination works
+  Drug Target Review
+  https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWFfdzREb1JiSVEwdGdObDRreUFZY2Z0dFEwY2s4TzU1REkyV2YzVjE1R2gyY2VCeDdhNHlzTXRTbXltN0tyb2dFNlNkT1dYX05UMm5NMVhfdnFldnZDZ19JWWNDTUh0WkE2X1JSRjFwYUZDYjlVZC1nWkE3ZnF1dDlhVFVzRXBiMDNjQW8zdm1ZUjROY0pxSkhCRm8zRXdTUlhjQTBDMGpHZWJiZUp6WjI2MA?oc=5
+
+- Effect of Dual-Task Training and Cognitive Rehabilitation in Individuals
+With Multiple Sclerosis.
+  ClinicalTrials.gov | Toros University
+  https://clinicaltrials.gov/study/NCT06949696
+
+- Lifestyle Physical Activity Intervention for Persons Newly Diagnosed With
+Multiple Sclerosis
+  ClinicalTrials.gov | University of Illinois Chicago
+  https://clinicaltrials.gov/study/NCT06355804
+
+==============================================================================
+Generated automatically from ClinicalTrials.gov API v2, three U.S. FDA RSS
+feeds (press releases, drugs, MedWatch), and curated news. Summaries,
+categories and impact scores generated by Google Gemini (gemini-3.6-flash).
+Compiled 2026-12-07 11:54 UTC.
+This briefing summarises public information for competitive intelligence
+purposes and is not medical, investment or regulatory advice.
+==============================================================================
