@@ -1,6 +1,21 @@
 {
   "issues": [
     {
+      "number": 21,
+      "date": "2026-12-14",
+      "path": "newsletters/2026-12-14/index.html",
+      "text_path": "newsletters/2026-12-14/newsletter.txt",
+      "item_count": 7,
+      "screened_count": 40,
+      "categories": {
+        "Clinical": 4,
+        "Commercial/Corporate": 3
+      },
+      "top_headline": "Roche expands its multiple sclerosis pipeline with $1.45B Progentos acquisition",
+      "ai_enabled": true,
+      "generated_at": "2026-12-14T17:51:11Z"
+    },
+    {
       "number": 20,
       "date": "2026-12-07",
       "path": "newsletters/2026-12-07/index.html",
