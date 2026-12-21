@@ -1,0 +1,426 @@
+==============================================================================
+MS MARKET PULSE
+Weekly competitive intelligence for the Multiple Sclerosis market
+==============================================================================
+Issue 22  |  14 Dec - 21 Dec 2026
+37 items screened  |  14 featured
+
+------------------------------------------------------------------------------
+EDITOR'S TAKE
+------------------------------------------------------------------------------
+Sanofi's completion of the pivotal Phase 3 PERSEUS trial evaluating
+tolebrutinib in primary progressive multiple sclerosis (PPMS) represents the
+week's top milestone in a segment long starved for effective therapies. This
+move highlights a broader wave of late-stage BTK inhibitor progression in non-
+relapsing and progressive forms of MS, mirrored by Zenas BioPharma initiating
+a Phase 3 trial for orelabrutinib in PPMS and Roche transitioning its Phase 3
+fenebrutinib RMS and PPMS studies to active, non-recruiting status. In
+parallel, anti-CD20 players are aggressively pursuing subcutaneous lifecycle
+extensions and dosing optimizations, illustrated by TG Therapeutics advancing
+SC ublituximab autoinjector studies and Novartis testing a novel maintenance
+regimen for ofatumumab. Pediatric MS has also solidified as a secondary
+competitive frontier, with TG Therapeutics, Bristol Myers Squibb (ozanimod),
+and Biogen (diroximel/dimethyl fumarate) actively recruiting Phase 3 pediatric
+cohorts against fingolimod. Moving forward, competitive positioning will hinge
+on the forthcoming efficacy readouts from Sanofi's PERSEUS trial and Roche's
+fenebrutinib studies to prove whether oral BTK inhibitors can successfully
+slow disability progression.
+
+------------------------------------------------------------------------------
+REGULATORY  (nothing featured)
+------------------------------------------------------------------------------
+1 item screened in this category, none clearing the impact threshold. Listed
+under Also tracked below.
+
+------------------------------------------------------------------------------
+CLINICAL  (14 items)
+------------------------------------------------------------------------------
+
+1. A Study of the Efficacy and Safety of BCD-281 in Patients With Relapsing-
+Remitting Multiple Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 18 Dec 2026 | Phase 3 | Active Not
+   Recruiting | Biocad | NCT07321093
+
+   Biocad's Phase 3 study evaluating BCD-281 versus an undisclosed reference
+   drug in patients with relapsing multiple sclerosis has transitioned to
+   Active, Not Recruiting status. The trial (NCT07321093) is evaluating the
+   efficacy, safety, pharmacokinetics, pharmacodynamics, and immunogenicity of
+   the candidate. Completion of enrollment marks a key operational milestone
+   toward generating pivotal comparative data for the asset.
+
+   WHY IT MATTERS: The progression of Biocad's BCD-281 Phase 3 program
+   advances a potential biosimilar or follow-on therapeutic into late-stage
+   development, threatening market share for established relapsing MS disease-
+   modifying therapies in applicable regional markets.
+   https://clinicaltrials.gov/study/NCT07321093
+
+2. Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to
+Intravenous Administration in Adult Participants With Multiple Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 18 Dec 2026 | Phase 3 | Active Not
+   Recruiting | Sanofi | NCT07325292
+
+   Sanofi has reached Active, Not Recruiting status for NCT07325292, an open-
+   label Phase 3 trial evaluating the non-inferiority of subcutaneous (SC)
+   versus intravenous (IV) frexalimab administered every four weeks. The study
+   enrolled adults aged 18 to 60 with relapsing multiple sclerosis (RMS) or
+   non-relapsing secondary progressive multiple sclerosis (nrSPMS), utilizing
+   a 48-week primary intervention duration across Parts A and B. A 6-month
+   safety follow-up and an optional Part C long-term extension precede
+   transition to a dedicated long-term safety study.
+
+   WHY IT MATTERS: Demonstrating non-inferiority for an every-four-week
+   subcutaneous frexalimab regimen could offer Sanofi a superior convenience
+   profile over IV formulations, directly threatening established B-cell
+   therapies and competing novel mechanisms in RMS and nrSPMS.
+   https://clinicaltrials.gov/study/NCT07325292
+
+3. A Study of Orelabrutinib in Patients With Primary Progressive Multiple
+Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 18 Dec 2026 | Phase 3 | Recruiting |
+   Zenas BioPharma (USA), LLC | NCT07067463
+
+   Zenas BioPharma has initiated recruitment for a global Phase 3 clinical
+   trial evaluating orelabrutinib, a CNS-penetrable BTK inhibitor, in patients
+   with primary progressive multiple sclerosis (PPMS). The randomized, double-
+   blind, placebo-controlled study (NCT07067463) plans to enroll approximately
+   705 subjects in a 2:1 ratio, with treatment lasting between 30 and 60
+   months and a minimum treatment duration of 12 months.
+
+   WHY IT MATTERS: The progression of orelabrutinib into Phase 3 clinical
+   development introduces a novel CNS-penetrable BTK inhibitor into the high-
+   unmet-need PPMS landscape, directly competing with late-stage pipeline
+   assets from established players like Roche and Sanofi.
+   https://clinicaltrials.gov/study/NCT07067463
+
+4. Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified
+Regimen of Ublituximab
+   Impact 4/5 | ClinicalTrials.gov | 17 Dec 2026 | Phase 3 | Recruiting | TG
+   Therapeutics, Inc. | NCT05877963
+
+   TG Therapeutics is recruiting for an open-label and placebo-controlled
+   Phase 3b trial (NCT05877963) evaluating a modified dosing regimen of its
+   anti-CD20 monoclonal antibody ublituximab in participants with relapsing
+   multiple sclerosis (RMS). The three-part study assesses efficacy via T1
+   Gadolinium-enhancing lesions (Part A and C), pharmacokinetics (Part B), and
+   outcomes in patients with a suboptimal response to prior anti-CD20 therapy
+   (Part C).
+
+   WHY IT MATTERS: Data from this trial could allow TG Therapeutics to
+   optimize ublituximab dosing and capture market share from established anti-
+   CD20 competitors like Roche (ocrelizumab) and Novartis (ofatumumab),
+   particularly in patients with suboptimal prior anti-CD20 responses.
+   https://clinicaltrials.gov/study/NCT05877963
+
+5. Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine
+Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS)
+   Impact 4/5 | ClinicalTrials.gov | 17 Dec 2026 | Phase 3 | Completed |
+   Sanofi | NCT04458051
+
+   Sanofi completed the Phase 3 PERSEUS trial evaluating its BTK inhibitor
+   tolebrutinib (SAR442168) against placebo in patients with primary
+   progressive multiple sclerosis (PPMS). The study aimed to assess the drug's
+   efficacy in delaying disability progression as its primary objective,
+   alongside secondary measures including MRI lesion load, cognitive
+   performance, physical function, and safety. Final completion of this
+   pivotal trial marks a key clinical milestone for Sanofi's neuroinflammation
+   pipeline in a non-relapsing MS indication with high unmet need.
+
+   WHY IT MATTERS: Completion of the PERSEUS trial positions Sanofi to
+   generate pivotal data in PPMS, directly impacting Roche's market dominance
+   with Ocrevus (ocrelizumab), the current standard of care in primary
+   progressive disease.
+   https://clinicaltrials.gov/study/NCT04458051
+
+6. Study to Assess Effects of Ublituximab in Pediatric Participants With
+Relapsing Forms of Multiple Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 17 Dec 2026 | Phase 2, Phase 3 |
+   Recruiting | TG Therapeutics, Inc. | NCT07220252
+
+   TG Therapeutics has initiated recruitment for a Phase 2/3 trial
+   (NCT07220252) evaluating ublituximab in pediatric participants aged 10 to
+   under 18 years with relapsing forms of multiple sclerosis (RMS). Part A
+   will assess the asset's pharmacokinetics and pharmacodynamics, while Part B
+   will evaluate the non-inferiority of ublituximab compared to fingolimod in
+   patients weighing at least 25 kg, followed by a long-term safety and
+   efficacy extension period (Part C).
+
+   WHY IT MATTERS: A successful trial could enable TG Therapeutics to expand
+   ublituximab's label into pediatric RMS, directly competing with established
+   pediatric options like Novartis's fingolimod.
+   https://clinicaltrials.gov/study/NCT07220252
+
+7. A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety,
+Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants
+With Relapsing Multiple Sclerosis (RMS)
+   Impact 4/5 | ClinicalTrials.gov | 17 Dec 2026 | Phase 3 | Active Not
+   Recruiting | TG Therapeutics, Inc. | NCT07211633
+
+   TG Therapeutics is conducting a Phase 3 study (NCT07211633) assessing the
+   pharmacokinetics, pharmacodynamics, safety, radiological, and clinical
+   effects of subcutaneous (SC) ublituximab compared to intravenous (IV)
+   administration in participants with relapsing multiple sclerosis (RMS). The
+   trial status is currently active, not recruiting, with a listed completion
+   date of 17 Dec 2026.
+
+   WHY IT MATTERS: A successful subcutaneous formulation of ublituximab would
+   allow TG Therapeutics to compete more directly with subcutaneous and self-
+   administered anti-CD20 therapies in relapsing MS, threatening intravenous
+   anti-CD20 market share held by incumbents like Roche.
+   https://clinicaltrials.gov/study/NCT07211633
+
+8. Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With
+Teriflunomide in Relapsing Multiple Sclerosis (RMS)
+   Impact 4/5 | ClinicalTrials.gov | 16 Dec 2026 | Phase 3 | Active Not
+   Recruiting | Hoffmann-La Roche | NCT04586023
+
+   Hoffmann-La Roche's Phase 3 trial (NCT04586023) evaluating fenebrutinib
+   against teriflunomide in adult participants with relapsing multiple
+   sclerosis (RMS) has transitioned to active, not recruiting status. The
+   double-blind study assesses fenebrutinib's efficacy and safety on
+   disability progression and annualized relapse rates, with Roche retaining
+   discretion to initiate an open-label extension after the double-blind
+   treatment results are disclosed.
+
+   WHY IT MATTERS: The completion of enrollment in this pivotal trial advances
+   Roche's oral BTK inhibitor fenebrutinib closer to a Phase 3 readout against
+   Sanofi's standard-of-care first-line oral agent Aubagio (teriflunomide).
+   https://clinicaltrials.gov/study/NCT04586023
+   Also reported by ClinicalTrials.gov:
+   https://clinicaltrials.gov/study/NCT04586010
+
+9. A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With
+Ocrelizumab in Adult Participants With Primary Progressive Multiple Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 16 Dec 2026 | Phase 3 | Active Not
+   Recruiting | Hoffmann-La Roche | NCT04544449
+
+   Hoffmann-La Roche's Phase 3 study evaluating daily oral fenebrutinib
+   against intravenous ocrelizumab in 985 adults with Primary Progressive
+   Multiple Sclerosis (PPMS) has transitioned to 'Active Not Recruiting'
+   status. The trial randomized participants 1:1 in a double-blind design to
+   evaluate efficacy and safety on disability progression, with an Open-Label
+   Extension contingent on positive primary analysis outcomes.
+
+   WHY IT MATTERS: Completion of recruitment for this Phase 3 trial advances a
+   head-to-head evaluation between Roche's investigational oral BTK inhibitor
+   fenebrutinib and its standard-of-care IV anti-CD20 monoclonal antibody
+   ocrelizumab in PPMS.
+   https://clinicaltrials.gov/study/NCT04544449
+
+10. Study to Evaluate the Effectiveness and Safety of Ozanimod Compared to
+Fingolimod in Children and Adolescents With Relapsing Remitting Multiple
+Sclerosis
+   Impact 4/5 | ClinicalTrials.gov | 15 Dec 2026 | Phase 3 | Recruiting |
+   Bristol-Myers Squibb | NCT06408259
+
+   Bristol Myers Squibb is actively recruiting for a Phase 3 study
+   (NCT06408259) comparing ozanimod to fingolimod in pediatric and adolescent
+   patients with relapsing-remitting multiple sclerosis. The trial aims to
+   evaluate the effectiveness, safety, tolerability, pharmacokinetics, and
+   pharmacodynamics of ozanimod against active comparator fingolimod in this
+   younger demographic. Enrollment remains ongoing with an estimated primary
+   completion date in December 2026.
+
+   WHY IT MATTERS: This trial position Bristol Myers Squibb to expand
+   Zeposia's label into pediatric RRMS, directly challenging Novartis's
+   Gilenya in the younger patient population.
+   https://clinicaltrials.gov/study/NCT06408259
+
+11. Pharmacokinetics, Pharmacodynamics, Safety and Tolerability of a New
+Maintenance Dosing Regimen of Ofatumumab
+   Impact 4/5 | ClinicalTrials.gov | 15 Dec 2026 | Phase 3 | Active Not
+   Recruiting | Novartis Pharmaceuticals | NCT06869785
+
+   Novartis Pharmaceuticals has progressed its Phase 3 trial (NCT06869785)
+   evaluating a new maintenance dosing regimen of ofatumumab to 'Active, Not
+   Recruiting' status in participants with relapsing multiple sclerosis. The
+   study directly compares the pharmacokinetics, pharmacodynamics, safety, and
+   tolerability of the novel dosage against the currently approved ofatumumab
+   regimen, followed by an extended treatment phase.
+
+   WHY IT MATTERS: A successfully modified maintenance regimen for ofatumumab
+   could enhance patient convenience and adherence, helping Novartis defend
+   Kesimpta's market share against competing anti-CD20 therapies like Roche's
+   Ocrevus and TG Therapeutics' Briumvi.
+   https://clinicaltrials.gov/study/NCT06869785
+
+12. A Study to Evaluate the Safety, Pharmacokinetics, Pharmacodynamics, and
+Efficacy of RO7268489 as Add-on Therapy to Ocrelizumab, in Participants With
+Progressive Forms of Multiple Sclerosis (MS)
+   Impact 3/5 | ClinicalTrials.gov | 18 Dec 2026 | Phase 2 | Recruiting |
+   Hoffmann-La Roche | NCT07282574
+
+   Hoffmann-La Roche has initiated a Phase 2 trial (NCT07282574) evaluating
+   RO7268489 as an add-on therapy to ocrelizumab in adult patients with
+   progressive forms of multiple sclerosis. The study includes a double-blind
+   treatment period followed by an open-label extension to assess efficacy,
+   safety, pharmacokinetics, and pharmacodynamics of the combination regimen.
+
+   WHY IT MATTERS: Roche is seeking to protect and expand its dominant
+   position in progressive MS by developing a novel add-on strategy to fortify
+   ocrelizumab against emerging competitive therapies.
+   https://clinicaltrials.gov/study/NCT07282574
+
+13. A Study to Evaluate Pharmacokinetics (PK) and Safety of Subcutaneous (SC)
+Ublituximab Administered at Various Injection Sites and Relative
+Bioavailability Via Autoinjector (AI) Versus Syringe Subcutaneously in
+Participants With Multiple Sclerosis (MS)
+   Impact 3/5 | ClinicalTrials.gov | 17 Dec 2026 | Phase 2 | Active Not
+   Recruiting | TG Therapeutics, Inc. | NCT07503873
+
+   TG Therapeutics is conducting a Phase 2 trial (NCT07503873) in participants
+   with Multiple Sclerosis to evaluate the pharmacokinetics, safety, and
+   relative bioavailability of subcutaneous ublituximab. The study assesses
+   administration across different injection sites as well as delivery via a
+   prefilled autoinjector pen versus a syringe, and its status is Active, Not
+   Recruiting.
+
+   WHY IT MATTERS: Enabling an autoinjector prefilled pen for subcutaneous
+   ublituximab positions TG Therapeutics to improve administration convenience
+   and compete more directly against rival anti-CD20 therapies in the MS
+   market.
+   https://clinicaltrials.gov/study/NCT07503873
+
+14. A Study to Learn About the Safety of Diroximel Fumarate (DRF) and Dimethyl
+Fumarate (DMF) and Their Effects on Relapses in Pediatric Participants With
+Relapsing Forms of Multiple Sclerosis (RMS)
+   Impact 3/5 | ClinicalTrials.gov | 16 Dec 2026 | Phase 3 | Recruiting |
+   Biogen | NCT07483632
+
+   Biogen has initiated recruitment for a 96-week randomized Phase 3 trial
+   (NCT07483632) evaluating diroximel fumarate (DRF) and dimethyl fumarate
+   (DMF) in pediatric patients with relapsing forms of multiple sclerosis. The
+   study assesses safety, relapse rates, and brain lesions compared to oral
+   fingolimod, with a weight-stratified design featuring an additional 96-week
+   extension period. Group A (<=40 kg) receives open-label DRF, while Group B
+   (>40 kg) is randomized to DRF, DMF, or fingolimod.
+
+   WHY IT MATTERS: If positive, this trial could enable Biogen to expand DRF
+   and DMF labels into pediatric RMS, defending its oral MS franchise against
+   active comparator fingolimod in a younger demographic.
+   https://clinicaltrials.gov/study/NCT07483632
+
+------------------------------------------------------------------------------
+COMMERCIAL/CORPORATE  (nothing featured)
+------------------------------------------------------------------------------
+2 items screened in this category, none clearing the impact threshold. Listed
+under Also tracked below.
+
+------------------------------------------------------------------------------
+ALSO TRACKED THIS WEEK  (23 items)
+------------------------------------------------------------------------------
+Screened and scored below the impact threshold. Listed for completeness.
+
+- Assessment of the Quality of Life of Multiple Sclerosis Patients Treated
+With Ofatumumab in Real-life in France
+  ClinicalTrials.gov | Novartis Pharmaceuticals
+  https://clinicaltrials.gov/study/NCT06157086
+
+- A Study Evaluating the Effect of BRIUMVI® (Ublituximab) on Pregnancy and
+Infant Outcomes in Participants With Multiple Sclerosis (MS)
+  ClinicalTrials.gov | TG Therapeutics, Inc.
+  https://clinicaltrials.gov/study/NCT06433765
+
+- Online Mindfulness-Based Cognitive Therapy for People With Multiple
+Sclerosis With Mild-Moderate Depression
+  ClinicalTrials.gov | Robert Simpson
+  https://clinicaltrials.gov/study/NCT07742579
+
+- A Basket Study of CTA313 in Participants With Active Autoimmune Diseases
+  ClinicalTrials.gov | Imviva Bio
+  https://clinicaltrials.gov/study/NCT07783269
+
+- Effects of a Combined Supplementation of Conjugated Linoleic Acid (CLA) and
+Probiotics (Vivomixx®) as add-on to a First-line Immunotherapy in Relapsing-
+remitting Multiple Sclerosis
+  ClinicalTrials.gov | Universität Münster
+  https://clinicaltrials.gov/study/NCT05920018
+
+- Risk Factors in Early Multiple Sclerosis
+  ClinicalTrials.gov | University of Colorado, Denver
+  https://clinicaltrials.gov/study/NCT03586986
+
+- Fatigue Investigation Using Digital Outcomes
+  ClinicalTrials.gov | Liliana Barrios
+  https://clinicaltrials.gov/study/NCT07783074
+
+- Treatment of Participants With Primary or Secondary Progressive Multiple
+Sclerosis
+  ClinicalTrials.gov | Tr1X, Inc.
+  https://clinicaltrials.gov/study/NCT07477639
+
+- Home Rehabilitation as Continuity of Care in MS
+  ClinicalTrials.gov | Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta
+  https://clinicaltrials.gov/study/NCT06699095
+
+- FDA puts myelin-repairing therapy for relapsing MS on development fast track
+  Multiple Sclerosis News Today
+  https://multiplesclerosisnewstoday.com/news-posts/2026/12/15/fda-grants-fast-track-status-myelin-repairing-therapy-relapsing-ms/
+
+- OER Glibenclamide for Neuropathic Pain in Multiple Sclerosis
+  ClinicalTrials.gov | University of Maryland, Baltimore
+  https://clinicaltrials.gov/study/NCT07221799
+
+- "Selfie" Videos: A Novel, Patient-centered, Comprehensive Approach to
+Measuring Function in MS
+  ClinicalTrials.gov | University of California, San Francisco
+  https://clinicaltrials.gov/study/NCT07222618
+
+- Functional Outcomes From Diets in Multiple Sclerosis
+  ClinicalTrials.gov | University of Alabama at Birmingham
+  https://clinicaltrials.gov/study/NCT05327322
+
+- Magnetic Resonance Imaging (MRI) to Evaluate Activity of Multiple Sclerosis
+(MS)
+  ClinicalTrials.gov | National Institute of Neurological Disorders and Stroke
+  (NINDS)
+  https://clinicaltrials.gov/study/NCT00001248
+
+- Treatment of multiple sclerosis with CD19-targeting CAR-T cells
+  Nature
+  https://www.nature.com/articles/s41467-026-79695-z
+
+- Effects of Scapular Proprioceptive Neuromuscular Facilitation (PNF)
+Exercises in Individuals With Multiple Sclerosis (MS)
+  ClinicalTrials.gov | Kahramanmaras Sutcu Imam University
+  https://clinicaltrials.gov/study/NCT08003203
+
+- Multiple sclerosis: an expert’s take
+  The University of North Carolina at Chapel Hill
+  https://www.unc.edu/discover/multiple-sclerosis-an-experts-take/
+
+- The Effects of Internet-Based and Supervised Exercise Programs in People
+With Multiple Sclerosis
+  ClinicalTrials.gov | Istanbul University - Cerrahpasa
+  https://clinicaltrials.gov/study/NCT06210581
+
+- Project BIPAMS: Behavioral Intervention for Physical Activity in Multiple
+Sclerosis
+  ClinicalTrials.gov | University of Alabama at Birmingham
+  https://clinicaltrials.gov/study/NCT03490240
+
+- BMI | Multiple Sclerosis Drug Pipeline Outlook for 2027
+  Fitch Solutions
+  https://www.fitchsolutions.com/bmi/pharmaceuticals/ms-treatment-pipeline-will-advance-in-2027-despite-setbacks-with-growing-focus-on-disability-progression-15-12-2026
+
+- Multiple Sclerosis Falls Insight Track
+  ClinicalTrials.gov | University of California, San Francisco
+  https://clinicaltrials.gov/study/NCT05837949
+
+- The Effect of m-LSVT BIG and Pilates Training on Cognitive Status, Physical
+Performance, and Proprioception in Individuals With Multiple Sclerosis
+  ClinicalTrials.gov | Cumhuriyet University
+  https://clinicaltrials.gov/study/NCT07968558
+
+- Exercise as Medicine in Multiple Sclerosis: Benefits, Safety, Prescription,
+and Neurologist-Led Promotion
+  practicalneurology.com
+  https://practicalneurology.com/diseases-diagnoses/ms-immune-disorders/exercise-as-medicine-in-multiple-sclerosis-benefits-safety-prescription-and-neurologist-led-promotion/86808/
+
+==============================================================================
+Generated automatically from ClinicalTrials.gov API v2, three U.S. FDA RSS
+feeds (press releases, drugs, MedWatch), and curated news. Summaries,
+categories and impact scores generated by Google Gemini (gemini-3.6-flash).
+Compiled 2026-12-21 09:25 UTC.
+This briefing summarises public information for competitive intelligence
+purposes and is not medical, investment or regulatory advice.
+==============================================================================
